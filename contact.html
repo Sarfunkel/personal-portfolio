@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+<script src="js/validation.js" defer></script>
+</head>
+
+
+<body>
+<header class="site-header">
+<button class="theme-icon-button" id="themeToggle" type="button" aria-label="Switch to light mode" title="Switch to light mode" aria-pressed="false">
+<span class="theme-icon" aria-hidden="true">☀</span>
+</button>
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="skills.html">Skills</a>
+<a href="projects.html">Projects</a>
+<a href="game.html">Game</a>
+<a class="active" href="game.html">Contact</a>
+</nav>
+</header>
+
+<main class="page-main">
+<section class="content-section">
+<h1 class="section-title">Contact <span>Me</span></h1>
+<div class="contact-info">
+<div><span class="info-label">Reach me at:</span>
+<p>Daniel Levy</p>
+<p style="color:#0057ee"><em><u><a href=mailto:2284722jac@gmail.com>2284722jac@gmail.com</a></u></em></p>
+<p style="color:#0057ee"><u><a href=https://github.com/Sarfunkel>GitHub</a></u></p>
+</div>
+</div>
+</div>
+<div class="contact-form-wrap">
+<h2>Or, send me a message!</h2>
+<form id="contactForm" novalidate>
+<div class="form-row">
+<div class="form-field">
+<label for="contactName">Full Name</label>
+<input id="contactName" name="name" required>
+<small class="field-error" id="nameError"></small>
+</div>
+<div class="form-field">
+<label for="contactEmail">Email Address</label>
+<input id="contactEmail" name="email" type="email" required>
+<small class="field-error" id="emailError"></small>
+</div>
+</div>
+<div class="form-field">
+<label for="contactSubject">Subject</label>
+<input id="contactSubject" name="subject" required>
+<small class="field-error" id="subjectError"></small>
+</div>
+<div class="form-field">
+<label for="contactMessage">Message</label>
+<textarea id="contactMessage" name="message" rows="5" required></textarea>
+<small class="field-error" id="messageError"></small>
+</div>
+<button class="primary-button" type="submit">Submit Message</button>
+<p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+</form>
+</div>
+</section>
+</main>
+</body>
+
+</html>
